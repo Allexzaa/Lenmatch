@@ -11,6 +11,9 @@ from fastapi import FastAPI, File, UploadFile, HTTPException
 from fastapi.responses import JSONResponse, HTMLResponse, FileResponse
 from fastapi.middleware.cors import CORSMiddleware
 import uvicorn
+import pdfplumber
+import camelot
+import pandas as pd
 
 # Configure Tesseract path for Windows
 pytesseract.pytesseract.tesseract_cmd = r'C:\Program Files\Tesseract-OCR\tesseract.exe'
@@ -363,6 +366,93 @@ def format_heloc_content(text, page_num):
     output += "\n" + "=" * 80 + "\n"
     return output
 
+def extract_tables_with_camelot(pdf_path):
+    """Extract tables using camelot for better financial data detection"""
+    try:
+        tables = camelot.read_pdf(str(pdf_path), pages='all', flavor='lattice')
+        extracted_tables = []
+
+        for i, table in enumerate(tables):
+            if len(table.df) > 0 and table.accuracy > 0.5:
+                table_data = {
+                    'page': table.page,
+                    'accuracy': table.accuracy,
+                    'dataframe': table.df,
+                    'formatted': format_camelot_table(table.df, i+1)
+                }
+                extracted_tables.append(table_data)
+
+        return extracted_tables
+    except Exception as e:
+        print(f"Camelot extraction failed: {e}")
+        return []
+
+def extract_tables_with_pdfplumber(pdf_path):
+    """Extract tables using pdfplumber for layout-aware extraction"""
+    try:
+        extracted_tables = []
+        with pdfplumber.open(pdf_path) as pdf:
+            for page_num, page in enumerate(pdf.pages):
+                tables = page.extract_tables()
+                for table_num, table in enumerate(tables):
+                    if table and len(table) > 1:
+                        df = pd.DataFrame(table[1:], columns=table[0] if table[0] else None)
+                        table_data = {
+                            'page': page_num + 1,
+                            'table_num': table_num + 1,
+                            'dataframe': df,
+                            'formatted': format_pdfplumber_table(df, page_num + 1, table_num + 1)
+                        }
+                        extracted_tables.append(table_data)
+        return extracted_tables
+    except Exception as e:
+        print(f"PDFPlumber extraction failed: {e}")
+        return []
+
+def format_camelot_table(df, table_num):
+    """Format tables extracted by camelot"""
+    output = f"\n**TABLE {table_num} (Camelot) - HIGH ACCURACY FINANCIAL DATA**\n"
+    output += "=" * 70 + "\n"
+
+    # Clean up the dataframe
+    df_clean = df.replace('', pd.NA).dropna(how='all').dropna(axis=1, how='all')
+
+    if df_clean.empty:
+        return output + "No valid data found\n"
+
+    # Check if this looks like a HELOC rate table
+    text_content = ' '.join(df_clean.astype(str).values.flatten())
+    if 'Prime' in text_content and any(score in text_content for score in ['740', '720', '700', '680']):
+        output += "HELOC RATE TABLE DETECTED:\n"
+        output += "-" * 50 + "\n"
+
+    # Format as aligned table
+    output += df_clean.to_string(index=False, na_rep='') + "\n"
+    output += "=" * 70 + "\n"
+    return output
+
+def format_pdfplumber_table(df, page_num, table_num):
+    """Format tables extracted by pdfplumber"""
+    output = f"\n**PAGE {page_num} - TABLE {table_num} (PDFPlumber)**\n"
+    output += "=" * 60 + "\n"
+
+    # Clean up the dataframe
+    df_clean = df.replace('', pd.NA).dropna(how='all').dropna(axis=1, how='all')
+
+    if df_clean.empty:
+        return output + "No valid data found\n"
+
+    # Check for financial content
+    text_content = ' '.join(df_clean.astype(str).values.flatten())
+    if any(term in text_content.upper() for term in ['FICO', 'RATE', 'PRIME', 'HELOC', 'FEE']):
+        output += "FINANCIAL TABLE DETECTED:\n"
+        output += "-" * 40 + "\n"
+
+    # Format table with better structure
+    output += df_clean.to_string(index=False, na_rep='') + "\n"
+    output += "=" * 60 + "\n"
+    return output
+
 def extract_rate_table(lines):
     """Extract and format the HELOC rate table as a proper table based on actual PDF structure"""
     # Look for the rate table section and extract the structured data
@@ -449,11 +539,28 @@ async def upload_pdf(file: UploadFile = File(...)):
         with open(pdf_path, "wb") as f:
             f.write(file_content)
 
-        # Extract text using PyMuPDF
+        # Extract text using enhanced methods with multiple libraries
         extracted_text = ""
 
         try:
-            # Open PDF with PyMuPDF
+            # First, try advanced table extraction with camelot and pdfplumber
+            camelot_tables = extract_tables_with_camelot(pdf_path)
+            pdfplumber_tables = extract_tables_with_pdfplumber(pdf_path)
+
+            # Add extracted tables to output
+            if camelot_tables:
+                extracted_text += "\n**CAMELOT TABLE EXTRACTION RESULTS**\n"
+                extracted_text += "=" * 80 + "\n"
+                for table in camelot_tables:
+                    extracted_text += table['formatted']
+
+            if pdfplumber_tables:
+                extracted_text += "\n**PDFPLUMBER TABLE EXTRACTION RESULTS**\n"
+                extracted_text += "=" * 80 + "\n"
+                for table in pdfplumber_tables:
+                    extracted_text += table['formatted']
+
+            # Open PDF with PyMuPDF for text extraction
             pdf_document = fitz.open(stream=file_content, filetype="pdf")
             total_pages = len(pdf_document)
 

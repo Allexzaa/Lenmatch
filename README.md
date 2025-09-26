@@ -15,6 +15,7 @@ This application is built in phases to create a comprehensive loan recommendatio
 ### Prerequisites
 - Python 3.8+
 - Tesseract OCR (for PDF text extraction)
+- ghostscript (required for camelot-py table extraction)
 
 ### Install Tesseract OCR
 **Windows:**
@@ -28,6 +29,20 @@ brew install tesseract
 **Ubuntu/Debian:**
 ```bash
 sudo apt-get install tesseract-ocr
+```
+
+### Install Ghostscript (Required for camelot-py)
+**Windows:**
+Download and install from: https://www.ghostscript.com/download/gsdnld.html
+
+**macOS:**
+```bash
+brew install ghostscript
+```
+
+**Ubuntu/Debian:**
+```bash
+sudo apt-get install ghostscript
 ```
 
 ### Install Python Dependencies
@@ -54,10 +69,15 @@ Once running, visit `http://localhost:8000/docs` for interactive API documentati
 **Features:**
 - PDF file upload endpoint (`/upload-pdf`)
 - Automatic directory creation (`./uploads`, `./extracted`)
-- Text extraction using PyMuPDF
-- OCR fallback with Tesseract for image-based PDFs
-- Raw text storage in `.txt` files
-- Comprehensive error handling
+- Multi-library text extraction:
+  - **PyMuPDF (fitz)** - Primary text extraction and image rendering
+  - **pdfplumber** - Advanced table extraction with layout preservation
+  - **camelot-py** - High-accuracy financial table detection
+  - **Pytesseract** - OCR fallback for image-based content
+- Enhanced financial document processing for HELOC programs
+- Intelligent table structure detection and formatting
+- Raw text storage in `.txt` files with structured output
+- Comprehensive error handling with graceful fallbacks
 
 **Files:**
 - `app.py` - Main FastAPI application
@@ -70,9 +90,15 @@ Once running, visit `http://localhost:8000/docs` for interactive API documentati
 
 **Key Capabilities:**
 - Handles both text-based and image-based PDFs
-- Automatic OCR when direct text extraction yields minimal content
-- Stores both original PDFs and extracted text
-- Returns extracted text in API response
+- Multi-tiered extraction approach:
+  1. **Camelot** - Detects and extracts complex financial tables with high accuracy
+  2. **PDFPlumber** - Preserves table structure and multi-column layouts
+  3. **PyMuPDF** - Direct text extraction with spatial awareness
+  4. **Tesseract OCR** - Fallback for scanned documents
+- HELOC-specific formatting and data recognition
+- Automatic financial table detection (FICO scores, Prime rates, fees)
+- Stores both original PDFs and structured extracted text
+- Returns comprehensive extraction results in API response
 
 ---
 
@@ -92,12 +118,37 @@ Lenmatch-Claude/
 └── extracted/            # Extracted text files (auto-created)
 ```
 
+## Technical Implementation
+
+### PDF Processing Libraries
+
+**pdfplumber** - Best for:
+- Multi-column financial reports
+- Preserving table layouts and structure
+- Complex document formatting
+
+**camelot-py** - Best for:
+- High-accuracy table detection
+- Financial charts and complex layouts
+- Structured data extraction with confidence scores
+
+**PyMuPDF (fitz)** - Best for:
+- Direct text extraction
+- Image rendering for OCR
+- Spatial text positioning
+
+**Pytesseract** - Best for:
+- Scanned documents
+- Image-based content
+- Fallback extraction
+
 ## Notes
 
 - Application creates necessary directories automatically on startup
-- OCR threshold set to 50 characters for automatic fallback
+- Multi-library approach ensures maximum extraction success
 - All files are processed and stored locally
 - No external API calls in Phase 1
+- Camelot requires ghostscript for PDF processing
 
 ## Future Considerations
 
