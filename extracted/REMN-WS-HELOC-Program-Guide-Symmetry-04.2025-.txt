@@ -1,0 +1,496 @@
+
+=== PAGE 1 - HELOC PROGRAM GUIDE ===
+================================================================================
+
+**HELOC RATE TABLE - Purchase & Refinance (Concurrent Close)**
+======================================================================
+
+FICO / HCLTV │                                            ≤89.99%
+────────────┼───────────────────────────────────────────────────
+Draw Amount  │ $25K - $99,999  │ $100K - $199,999 │ $200,000+      
+────────────┼───────────────┼───────────────┼───────────────
+740+         │ Prime + 1.50%   │ Prime + 0.50%   │ Prime + 0.25%  
+720-739      │ Prime + 2.00%   │ Prime + 1.00%   │ Prime + 0.75%  
+700-719      │ Prime + 2.50%   │ Prime + 2.00%   │ Prime + 1.50%  
+680-699      │ Prime + 3.00%   │ Prime + 2.50%   │ Prime + 2.00%  
+──────────────────────────────────────────────────────────────────────
+
+
+
+HEADER: Symmetry Lending HELOC Program
+------------------------------
+DESCRIPTION: This information is provided for the use of mortgage professionals only and is not intended for distribution to consumers or other third parties.   Guidelines, rates and fees are subject to change without
+DESCRIPTION: notice.  © 2014 REMN Wholesale a division of HomeBridge Financial Services, Inc. DBA Real Estate Mortgage Network. NMLS #6521 All rights reserved.
+DESCRIPTION: April 2025                                                                                                                                                                                                      Page 1 of 5
+PERCENTAGE: ≤89.99%
+
+HEADER: Draw Amount
+-----------
+
+HEADER: $25K - $99,999
+--------------
+
+HEADER: $100K - $199,999
+----------------
+
+HEADER: $200,000+
+---------
+**HELOC FEES STRUCTURE**
+==================================================
+Annual Loan Maintenance Fee
+FEE:  → $150 (
+Lender Origination Fee
+FEE:  → $450 (Except New Jersey)
+Lender Application Fee
+FEE:  → $450 (New Jersey Only)
+JR Title Fees
+FEE: For HELOCs > → $250,000
+Recording Fees
+As Applicable
+Third - Party Fees
+As Applicable
+FEE: If HELOC request is > → $250K, a full appraisal will be required at market determined cost. The cost of the appraisal will be paid
+by the borrower in place of the BPO fee.
+**HELOC PROGRAM OVERVIEW**
+==================================================
+CRITERIA: Occupancy
+TYPE: Primary
+TYPE: Second Home
+CRITERIA: Max CLTV
+VALUE: 89.99%
+VALUE: 85.00%
+CRITERIA: Minimum FICO
+INFO: 680
+INFO: 700
+CRITERIA: Maximum DTI
+VALUE: 45%
+VALUE: 43%
+INFO: Maximum Line Amount
+VALUE: $1,000,000 (Max 75% CLTV / Min 720 FICO)
+CRITERIA: $750,000 (80% Max CLTV)
+CRITERIA: $500,000 (89.99% Max CLTV)
+AMOUNT: $500,000
+AMOUNT: Loan Amounts over $750K are ineligible in CA, DE, MD, ME, OK, TN
+AMOUNT: Min $300K Loan Amount in NC
+AMOUNT: Max $500K Loan Amount in MD
+INFO: Non-Occupant Co-Borrower
+VALUE: Allowed with 720+ FICO for Primary Wage Earner
+INFO: Minimum Initial Draw
+AMOUNT: $50,000 (AZ, CA, FL, OR, WA)
+AMOUNT: $25,000 (All Other States)
+INFO: Max Combined Loan Amount
+AMOUNT: $3,000,000
+INFO: Tradeline Requirements
+INFO: 1 Open / Active, with DU/LP Approval
+INFO: Property Type
+INFO: SFR, 2-4 Units, PUD, Townhome, Condo, Double-Wide MH (1976+)
+INFO: Acreage Restrictions
+INFO: No Acreage Limit if Common to Market
+INFO: Max Properties Owned
+INFO: Total of Four (4) Properties Owned by Borrower* (Including Subject)
+INFO: *REMN Overlay
+INFO: Loan Term
+INFO: 5 Year Draw w/ I/O Payments / 25 Year Amortizing Repayment
+INFO: Qualifying HELOC Payment
+VALUE: Fully Drawn Line at Start Rate + 2.00%, Amortized over 30 Year Term
+INFO: Eligible Geography
+INFO: AL, AK, AZ, CA, CO, CT, DE, FL, GA, IA, ID, IN, KS, KY, MA, MD, ME, MI, MN, MT, NC,
+INFO: NE, NH, NJ, NM, NV, OH, OK, OR, PA, SC, TN, UT, VA, VT, WA, WI, WY
+
+================================================================================
+
+=== PAGE 2 - HELOC PROGRAM GUIDE ===
+================================================================================
+
+
+HEADER: Symmetry Lending HELOC Program
+------------------------------
+DESCRIPTION: This information is provided for the use of mortgage professionals only and is not intended for distribution to consumers or other third parties.   Guidelines, rates and fees are subject to change without
+DESCRIPTION: notice.  © 2014 REMN Wholesale a division of HomeBridge Financial Services, Inc. DBA Real Estate Mortgage Network. NMLS #6521 All rights reserved.
+DESCRIPTION: April 2025                                                                                                                                                                                                      Page 2 of 5
+CREDIT: Credit
+
+HEADER: Guideline Overlay
+-----------------
+CREDIT: Credit Score
+CREDIT: Symmetry will pull its own tri-merged credit report on each borrower upon receipt of
+CREDIT: submission. The mid-score for the Primary Wage-Earner must meet the minimums for
+
+HEADER: each program.
+-------------
+
+HEADER: Derogatory Seasoning
+--------------------
+DESCRIPTION: Follow FNMA guidance for seasoning requirements on Short Sale, Foreclosure, Deed in
+CREDIT: Lieu, and Bankruptcy. Refer to FNMA Selling Guide. No major derogatory credit following
+DESCRIPTION: Foreclosure, Bankruptcy, Deed in Lieu, or Short Sale.
+CREDIT: Credit Accounts with Modification,
+
+HEADER: Deferment, or Forbearance
+-------------------------
+DESCRIPTION: Mortgage, home equity, installment, or revolving accounts that are reporting a
+DESCRIPTION: modification plan, a payment deferral plan, or forbearance plan to the account, follow
+DESCRIPTION: FNMA guidance. Please refer to the FNMA selling guide.
+CREDIT: Recent Credit Inquiries
+CREDIT: All recent credit inquiries must be explained via LOX or Processor’s Certification. Any new
+DESCRIPTION: debt must be verified and factored into DTI ratios. Refer to FNMA Selling Guide.
+
+HEADER: Tradeline Requirements
+----------------------
+DESCRIPTION: All borrowers contributing income for qualifying must collectively meet these
+
+HEADER: requirements:
+-------------
+
+HEADER: Piggyback
+---------
+DESCRIPTION: For all Piggyback loans submitted with FNMA DU or FHLMC LP approval: must meet the
+
+HEADER: following minimum tradeline requirements:
+-----------------------------------------
+DESCRIPTION: • One (1) tradeline reporting that is open, active, and current, OR
+DESCRIPTION: • One (1) tradeline reporting that was once open and paid as agreed for a minimum of five
+
+HEADER: (5) years.
+----------
+
+HEADER: Maximum # of Properties Owned
+-----------------------------
+DESCRIPTION: Maximum of 4 Total Properties* between all borrowers on the loan application.
+
+HEADER: *REMN Overlay
+-------------
+DESCRIPTION: Owned Properties include: Primary Res., Second Homes, Vacation Homes, Lot/Land,
+
+HEADER: Residential 1-4 Unit Properties
+-------------------------------
+DESCRIPTION: Owned Properties exclude: Commercial Real Estate, Multifamily (5 or more units) Real
+
+HEADER: Estate, Timeshares
+------------------
+
+HEADER: Lien Position
+-------------
+DESCRIPTION: Second Lien Piggybacks only. First Lien HELOCs not allowed.
+
+================================================================================
+
+=== PAGE 3 - HELOC PROGRAM GUIDE ===
+================================================================================
+
+
+HEADER: Symmetry Lending HELOC Program
+------------------------------
+DESCRIPTION: This information is provided for the use of mortgage professionals only and is not intended for distribution to consumers or other third parties.   Guidelines, rates and fees are subject to change without
+DESCRIPTION: notice.  © 2014 REMN Wholesale a division of HomeBridge Financial Services, Inc. DBA Real Estate Mortgage Network. NMLS #6521 All rights reserved.
+DESCRIPTION: April 2025                                                                                                                                                                                                      Page 3 of 5
+
+**INCOME/EMPLOYMENT/DEBT**
+==================================================
+
+HEADER: Ratios
+------
+
+HEADER: Guideline Overlay
+-----------------
+
+HEADER: Income Calculations &
+---------------------
+
+HEADER: Documentation
+-------------
+DESCRIPTION: Follow Agency Income Guidelines (refer to FNMA Selling Guide) with limited
+
+HEADER: overlays.
+---------
+
+HEADER: Non-Occupant Co-Borrower
+------------------------
+
+HEADER: Income
+------
+CREDIT: Allowed with 720+ FICO for the primary wage earner
+
+HEADER: Paystubs
+--------
+DESCRIPTION: Must have 1 Paystub dated no more than 60 days prior to the submission date.
+
+HEADER: - Must include all year-to-date earnings.
+-----------------------------------------
+
+HEADER: Self-Employed Income
+--------------------
+
+HEADER: Calculation
+-----------
+DESCRIPTION: Follow FNMA guidelines and requirements that are laid out for calculating the income
+
+HEADER: derived from Self-Employed businesses.
+--------------------------------------
+
+HEADER: Income Documentation
+--------------------
+DESCRIPTION: Follow the income documentation requirements outlined in the DU/LP findings. This
+DESCRIPTION: includes FNMA Day 1 Certainty, when DU findings allow.
+
+HEADER: Rental income Requirements
+--------------------------
+DESCRIPTION: Executed lease agreement with an initial duration of 12 months.
+DESCRIPTION: - Verification of deposit matching the monthly lease agreement OR verification of deposit
+INFO: of the security deposit on a newly executed lease.
+DESCRIPTION: A Form 1007 or Form 1025 rent schedule on subject property purchase transactions is
+
+HEADER: acceptable.
+-----------
+DESCRIPTION: When using rental income on a subject property, full rental income and full property
+DESCRIPTION: liabilities (cannot do a rental cashflow calculation) will be included.
+
+HEADER: Employment Related Assets
+-------------------------
+PERCENTAGE: If the employment related assets are in the form of stocks, bonds, or mutual funds, 100%
+DESCRIPTION: of the value (remaining after the costs for the transaction and consideration of any
+DESCRIPTION: penalty) will be used to determine the income stream. Please refer to the FNMA selling
+
+HEADER: guide.
+------
+
+HEADER: Declining Income (S/E,
+----------------------
+
+HEADER: Commission, Bonus)
+------------------
+
+HEADER: Use a 24-month average.
+-----------------------
+PERCENTAGE: - If income is declining by > 20%, calculation will be based on the most recent 12-months
+
+HEADER: earnings.
+---------
+DESCRIPTION: - If income is declining due to a one-time event (e.g. medical leave), income may be
+DESCRIPTION: adjusted to exclude that time period. This is analyzed on an exception basis.
+
+HEADER: Qualifying Payment
+------------------
+DESCRIPTION: Use applicable qualifying rates for payments on the 1st mortgage.
+DESCRIPTION: - Qualify for the HELOC with a 30-year P&I payment, at the approved HELOC amount, at
+PERCENTAGE: the Start Rate + 2.00%. Refer to Broker Pricing Guide located on the Symmetry Website
+
+HEADER: for Start Rate.
+---------------
+
+HEADER: Debt to Income Ratio
+--------------------
+PERCENTAGE: Primary Residence: Max 45.00% back-end DTI (No front-end DTI requirements)
+PERCENTAGE: Second Home: Max 43.00% back-end DTI (No front-end DTI requirements)
+
+HEADER: Tax Calculation
+---------------
+PERCENTAGE: Use 1.25% for the standard Real Estate Tax calculation for new construction. Supporting
+INFO: documentation allowed to evidence lower tax rates.
+
+================================================================================
+
+=== PAGE 4 - HELOC PROGRAM GUIDE ===
+================================================================================
+
+
+HEADER: Symmetry Lending HELOC Program
+------------------------------
+DESCRIPTION: This information is provided for the use of mortgage professionals only and is not intended for distribution to consumers or other third parties.   Guidelines, rates and fees are subject to change without
+DESCRIPTION: notice.  © 2014 REMN Wholesale a division of HomeBridge Financial Services, Inc. DBA Real Estate Mortgage Network. NMLS #6521 All rights reserved.
+DESCRIPTION: April 2025                                                                                                                                                                                                      Page 4 of 5
+
+HEADER: Allowable 1st Mortgage Types
+----------------------------
+
+HEADER: Fannie Mae, Freddie Mac, FHA
+----------------------------
+
+HEADER: Unallowable 1st Mortgage Types
+------------------------------
+
+HEADER: Cannot follow:
+--------------
+
+HEADER: -
+-
+INFO: USDA, VA, Jumbo QM, or Non-QM 1st mortgages
+
+HEADER: -
+-
+DESCRIPTION: 1st mortgages that have Interest-Only or Negative Amortization payment terms.
+
+HEADER: Installment Debts
+-----------------
+DESCRIPTION: May be excluded from DTI calculation when 10 or fewer months remain.
+
+HEADER: Revolving Debts
+---------------
+
+HEADER: -
+-
+DESCRIPTION: Use of assets to offset Revolving Debt is not allowed.
+
+HEADER: -
+-
+PERCENTAGE: Utilize 5% of the outstanding balance, for the monthly payment, when the credit
+DESCRIPTION: report does not show a payment or when the payment is marked as estimated.
+
+HEADER: -
+-
+DESCRIPTION: Use current statements to validate the balance and payment if it is lower than
+CREDIT: what the credit report indicates.
+
+HEADER: -
+-
+DESCRIPTION: For open 30-day charge accounts that do not reflect a monthly payment on the
+CREDIT: credit report, or 30-day accounts that reflect a monthly payment that is identical
+DESCRIPTION: to the account balance, please refer to FNMA selling guide.
+
+HEADER: Child Support Payments
+----------------------
+DESCRIPTION: Payments must be included in DTI calculation as installment debt.
+
+HEADER: Alimony
+-------
+DESCRIPTION: Payment amounts will be deducted from the borrower’s monthly income amount.
+CREDIT: Mortgage Credit Certificates
+INFO: Not allowed to be used as income.
+
+HEADER: Non-Resident Visa Requirements
+------------------------------
+DESCRIPTION: All qualifying Non-Permanent Resident Alien borrowers must hold a valid and eligible visa
+DESCRIPTION: issued by the USCIS as evidence of lawful presence in the U.S. Additionally, Non-
+DESCRIPTION: Permanent Resident Alien borrowers may be required to verify their ability to travel out of
+DESCRIPTION: and return to the U.S. All Non-Permanent Resident Alien applicants must have a Social
+
+HEADER: Security Number (SSN).
+----------------------
+DESCRIPTION: An Employment Authorization Card (EAD) by itself is not sufficient to document that a
+DESCRIPTION: non-U.S. Citizen is legally able to reside in the United States. It is known as a “work
+DESCRIPTION: permit” and is a document that provides its holder a legal right to work in the U.S. It is not
+INFO: the same thing as a green card.
+DESCRIPTION: The following documents are not acceptable in lieu of a valid SSN as they do not
+DESCRIPTION: evidence the applicant’s right to earn income in the U.S.:
+
+HEADER: -
+-
+DESCRIPTION: Individual Tax Identification Number (ITIN): Issued to an individual who is
+DESCRIPTION: ineligible for a SSN and is used for tax purposes only. An ITIN is a 9-digit
+DESCRIPTION: number, beginning with the number ‘9’ and formatted like an SSN.
+
+HEADER: -
+-
+DESCRIPTION: Matricula Consular Card: An identification card issued by the Mexican Consulate
+DESCRIPTION: to individuals who are otherwise undocumented (no green card or valid visa).
+DESCRIPTION: Matricula Consular Cards do not support legal residency in the U.S.
+
+HEADER: -
+-
+
+HEADER: The following Visa Types are Ineligible:
+----------------------------------------
+
+HEADER: o
+-
+DESCRIPTION: A-3; B-1; B-2; C-3 OPT; F-1; H-1C; I; J-1; K-1; M-1; M-2; O-2; P-1; P-2;
+INFO: P-3; Q-1; Q-2; R-1; U-1; U-2; U-3; U-4; U-5
+
+HEADER: US Citizenship
+--------------
+DESCRIPTION: Applications in Maryland require at least 1 applicant to be a US citizen
+INFO: All other states do not have this requirement
+
+================================================================================
+
+=== PAGE 5 - HELOC PROGRAM GUIDE ===
+================================================================================
+
+
+HEADER: Symmetry Lending HELOC Program
+------------------------------
+DESCRIPTION: This information is provided for the use of mortgage professionals only and is not intended for distribution to consumers or other third parties.   Guidelines, rates and fees are subject to change without
+DESCRIPTION: notice.  © 2014 REMN Wholesale a division of HomeBridge Financial Services, Inc. DBA Real Estate Mortgage Network. NMLS #6521 All rights reserved.
+DESCRIPTION: April 2025                                                                                                                                                                                                      Page 5 of 5
+
+HEADER: Collateral
+----------
+
+HEADER: Guideline Overlay
+-----------------
+
+HEADER: Appraisals
+----------
+DESCRIPTION: Accepting full appraisals and bifurcated appraisals submitted by originating
+DESCRIPTION: mortgage partners, subject to Lender’s Desk Review.
+
+HEADER: Age of Appraisals / Bifurcated
+------------------------------
+
+HEADER: Appraisals / Exterior-Only
+--------------------------
+
+HEADER: Appraisals / BPOs
+-----------------
+DESCRIPTION: Must not be older than 120- days at date of submission.
+DESCRIPTION: - Loan must be submitted less than 120 days from the date of the appraisal
+DESCRIPTION: - Loan must close less than 150 days from the date of the appraisal
+
+HEADER: Bifurcated Appraisals, Exterior-
+--------------------------------
+
+HEADER: Only Appraisals & BPOs
+----------------------
+DESCRIPTION: Can be ordered by lender when submitted with DU findings allowing PIW, or the appraisal
+INFO: is older than 120 days at submission.
+DESCRIPTION: - All Bifurcated Appraisals & BPOs subject to lender’s Desk Review
+DESCRIPTION: - Bifurcated Appraisals, Exterior-Only Appraisals & BPOs only allowed for loan amounts
+
+HEADER: less than $250,000
+------------------
+
+HEADER: Requirements for Accepting
+--------------------------
+
+HEADER: Expired Appraisals
+------------------
+DESCRIPTION: -Expired Appraisals with Recertification of Value (Re-Cert): Any original appraisals
+DESCRIPTION: that are expired according to these guidelines, but are dated within 1 calendar year of
+DESCRIPTION: loan application, will be accepted with a Re-Cert. The Re-Cert must be performed by a
+DESCRIPTION: licensed appraiser, dated within 30 days of the loan application, and dated within 60 days
+DESCRIPTION: of the loan funding. The Re-Cert must use updated comps and must state an updated
+DESCRIPTION: opinion of value. The original appraisal and Re-Cert must be reviewed by Lender’s
+DESCRIPTION: Appraisal Review Department. The value indicated on the original appraisal will be used if
+DESCRIPTION: the Re-Cert shows that the market conditions in the area where the property is located
+DESCRIPTION: are declining, order a BPO or Exterior-Only Appraisal.
+DESCRIPTION: -Expired Appraisals without Recertification of Value (Re-Cert): For any original
+DESCRIPTION: appraisals that are expired according to these guidelines and do not include a Re-Cert,
+DESCRIPTION: Lender will order a BPO or Exterior-Only Appraisal. The valuation must be reviewed and
+DESCRIPTION: accepted by Lender’s Appraisal Review Department. Lender will use the value indicated
+
+HEADER: on the valuation.
+-----------------
+
+HEADER: Condominiums
+------------
+DESCRIPTION: Follow agency guidelines. Refer to FNMA Selling Guide.
+
+HEADER: - No Condo Questionnaire required
+---------------------------------
+
+HEADER: Ineligible Property Types
+-------------------------
+DESCRIPTION: - Mobile Homes, Dome Homes, Earth or Berm Homes, Vacant Land, Non-Residential
+DESCRIPTION: Homes, Income producing Properties, Condotels, Leasehold Estates, and Manufactured
+DESCRIPTION: Homes that are single wide and / or built before 1976.
+DESCRIPTION: - Properties that are not typical to market with supporting comps
+
+HEADER: - No maximum acreage limitations.
+---------------------------------
+DESCRIPTION: Please Note: All properties must be typical to market with supporting comps
+
+HEADER: utilized in the valuation.
+--------------------------
+DESCRIPTION: Appraisals / Bifurcated Appraisals / BPOs, when ordered by the lender, will be charged to the borrower.
+
+================================================================================
